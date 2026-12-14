@@ -4,6 +4,8 @@ manifest:
       url-base: https://github.com/zmkfirmware
     - name: sekigon-gonnoc
       url-base: https://github.com/sekigon-gonnoc
+    - name: denisekart
+      url-base: https://github.com/denisekart
   projects:
     - name: zmk
       remote: zmkfirmware
@@ -25,5 +27,8 @@ manifest:
     - name: zmk-feature-non-lipo-battery-management
       remote: sekigon-gonnoc
       revision: main
+    - name: zmk-mouse-mover
+      remote: denisekart
+      revision: 9b689733299265ec9cc647c5e00370794c4de84c
   self:
     path: config
